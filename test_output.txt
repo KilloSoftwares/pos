@@ -1,0 +1,38 @@
+00:00 +0: loading /home/ty/Music/pos/test/widget_test.dart
+00:00 +0: Admin Login screen smoke test
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 94 pixels on the right.
+
+The relevant error-causing widget was:
+  Row Row:file:///home/ty/Music/pos/lib/screens/login_screen.dart:125:21
+
+The overflowing RenderFlex has an orientation of Axis.horizontal.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#0a687 relayoutBoundary=up19 OVERFLOWING:
+  creator: Row ← Column ← BackdropFilter ← Padding ← DecoratedBox ← Container ← ClipRRect ← GlassBox ←
+    SizedBox ← _SingleChildViewport ← IgnorePointer-[GlobalKey#49718] ← Semantics ← ⋯
+  parentData: offset=Offset(0.0, 348.0); flex=null; fit=null (can use size)
+  constraints: BoxConstraints(0.0<=w<=347.0, 0.0<=h<=Infinity)
+  size: Size(347.0, 48.0)
+  direction: horizontal
+  mainAxisAlignment: spaceBetween
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -1: Admin Login screen smoke test [E]
+  Test failed. See exception logs above.
+  The test description was: Admin Login screen smoke test
+  
+00:02 +0 -1: Some tests failed.

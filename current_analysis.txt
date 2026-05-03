@@ -1,0 +1,6 @@
+Analyzing pos...                                                
+
+  error • The named parameter 'width' isn't defined • lib/screens/customers_view.dart:376:9 • undefined_named_parameter
+  error • The named parameter 'width' isn't defined • lib/widgets/product_dialogs.dart:49:9 • undefined_named_parameter
+  error • Expected an identifier • lib/widgets/product_dialogs.dart:62:33 • missing_identifier
+

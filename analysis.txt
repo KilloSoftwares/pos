@@ -1,0 +1,43 @@
+Analyzing pos...                                                
+
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_view.dart:101:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_view.dart:144:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_view.dart:144:99 • deprecated_member_use
+warning • Duplicate import • lib/screens/dashboard_screen.dart:9:8 • duplicate_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard_screen.dart:58:87 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard_screen.dart:141:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard_screen.dart:146:40 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/dashboard_screen.dart:155:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/inventory_view.dart:28:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/inventory_view.dart:67:62 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/inventory_view.dart:67:100 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/login_screen.dart:70:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/login_screen.dart:85:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/settings_view.dart:66:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/settings_view.dart:96:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/settings_view.dart:99:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/terminal_view.dart:72:96 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/terminal_view.dart:161:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/terminal_view.dart:165:43 • deprecated_member_use
+  error • The function 'StateProvider' isn't defined • lib/services/pos_provider.dart:30:26 • undefined_function
+  error • Classes can only extend other classes • lib/services/pos_provider.dart:41:28 • extends_non_class
+  error • Too many positional arguments: 0 expected, but 1 found • lib/services/pos_provider.dart:42:26 • extra_positional_arguments
+  error • Undefined name 'state' • lib/services/pos_provider.dart:45:27 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:47:7 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:48:29 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:50:31 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:50:59 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:52:13 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:55:7 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:55:19 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:60:5 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:60:13 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:64:5 • undefined_identifier
+  error • Undefined name 'state' • lib/services/pos_provider.dart:67:23 • undefined_identifier
+  error • The function 'StateNotifierProvider' isn't defined • lib/services/pos_provider.dart:70:22 • undefined_function
+  error • The function 'StateProvider' isn't defined • lib/services/pos_provider.dart:74:30 • undefined_function
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/glass_box.dart:27:31 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/glass_box.dart:27:31 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/glass_box.dart:30:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/glass_box.dart:30:33 • deprecated_member_use
+
